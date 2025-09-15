@@ -20,5 +20,6 @@ public class Main {
             number++;
         }
         System.out.println("FFinsl Result iss : " + sum);
+
     }
 }
